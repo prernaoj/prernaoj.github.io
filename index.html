@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prerna Ojha | Public Health Professional</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ========================================================
+       TOP NAVIGATION BAR
+       - Fixed at top, highlights active section on scroll
+       ======================================================== -->
+  <header id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo / Name mark (left side) -->
+      <a href="#home" class="nav-logo">P·O</a>
+
+      <!-- Hamburger button (mobile only) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Navigation links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#about"          class="nav-link">About</a>
+        <a href="#projects"       class="nav-link">Projects</a>
+        <a href="#research"       class="nav-link">Research Outputs</a>
+        <a href="#interests"      class="nav-link">Areas of Interest</a>
+        <a href="#conferences"    class="nav-link">Conferences &amp; Certifications</a>
+        <!-- CV link — replace href with actual PDF path when ready -->
+        <a href="assets/PrernaCV.pdf" class="nav-link nav-cv" target="_blank" rel="noopener">CV</a>
+        <a href="#contact"        class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================================================
+       HERO / LANDING SECTION
+       ======================================================== -->
+  <section id="home" class="section-hero">
+    <div class="hero-content fade-in">
+      <p class="hero-eyebrow">Public Health · Research · Policy</p>
+      <h1 class="hero-name">Prerna Ojha</h1>
+      <p class="hero-tagline">
+        Bridging epidemiology, climate science, and systems thinking<br class="hide-sm" />
+        to build healthier, more equitable communities.
+      </p>
+      <div class="hero-cta">
+        <a href="#about" class="btn btn-primary">Explore Work</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <!-- Decorative botanical line art (pure CSS/SVG) -->
+    <div class="hero-deco" aria-hidden="true">
+      <svg viewBox="0 0 200 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M100 400 C100 300 60 250 80 150 C90 100 110 80 100 0"
+              stroke="currentColor" stroke-width="1" fill="none" opacity="0.25"/>
+        <path d="M100 280 C70 260 40 240 30 200" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+        <path d="M100 240 C130 220 155 195 160 160" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+        <path d="M100 180 C75 165 55 140 50 110" stroke="currentColor" stroke-width="1" opacity="0.15"/>
+        <circle cx="80" cy="145" r="3" fill="currentColor" opacity="0.2"/>
+        <circle cx="160" cy="158" r="2.5" fill="currentColor" opacity="0.2"/>
+        <circle cx="50" cy="108" r="2" fill="currentColor" opacity="0.15"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       ABOUT SECTION
+       ======================================================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">About</h2>
+
+      <div class="about-grid fade-in">
+
+        <!-- Left: bio text -->
+        <div class="about-text">
+          <p class="about-lead">
+            I am a public health researcher and analyst with expertise in epidemiology,
+            biostatistics, climate–health intersections, and evidence-based policy.
+          </p>
+          <p>
+            Currently a <strong>Research Analyst at the Council on Energy, Environment and
+            Water (CEEW)</strong>, I lead the development of city- and district-level Heat
+            Action Plans and contribute to global climate–health evidence platforms including
+            the Lancet Countdown and WHO's ATACH alliance.
+          </p>
+          <p>
+            My career spans academic research, implementation science, and policy advocacy—
+            from designing Monitoring &amp; Evaluation frameworks for maternal health
+            interventions to coordinating mobile medical units serving 20,000+ patients
+            across four states.
+          </p>
+          <p>
+            I hold an <strong>MPH in Epidemiology &amp; Biostatistics</strong> (Rank 2nd,
+            CGPA 8.85) from IIPH-Delhi, PHFI, and a <strong>Bachelor of Physiotherapy</strong>
+            (Rank 1st) from UPUMS, Saifai.
+          </p>
+        </div>
+
+        <!-- Right: education + key stats -->
+        <div class="about-sidebar">
+
+          <div class="sidebar-card">
+            <h3 class="sidebar-heading">Education</h3>
+            <div class="edu-item">
+              <span class="edu-year">2021 – 2023</span>
+              <p class="edu-degree">MPH — Epidemiology &amp; Biostatistics</p>
+              <p class="edu-inst">IIPH-Delhi, PHFI &nbsp;·&nbsp; CGPA 8.85 &nbsp;·&nbsp; Rank 2 / 60</p>
+            </div>
+            <div class="edu-item">
+              <span class="edu-year">2015 – 2021</span>
+              <p class="edu-degree">Bachelor of Physiotherapy</p>
+              <p class="edu-inst">UPUMS, Saifai &nbsp;·&nbsp; 76.5% &nbsp;·&nbsp; Rank 1 / 60</p>
+            </div>
+          </div>
+
+          <div class="sidebar-card stats-row">
+            <div class="stat">
+              <span class="stat-num">150+</span>
+              <span class="stat-label">Heat Action Plans</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">200K+</span>
+              <span class="stat-label">Lives Impacted</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Publications</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       PROJECTS SECTION
+       ======================================================== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">Projects</h2>
+      <p class="section-subtitle fade-in">
+        Selected initiatives spanning field implementation, policy design, and applied research.
+      </p>
+
+      <!-- Project cards grid -->
+      <!-- TO EDIT: Update title, org, description, tags, and link for each card -->
+      <div class="cards-grid fade-in">
+
+        <div class="card">
+          <div class="card-tag-top">Climate &amp; Health</div>
+          <h3 class="card-title">City &amp; District Heat Action Plans</h3>
+          <p class="card-org">CEEW &nbsp;·&nbsp; 2024–Present</p>
+          <p class="card-desc">
+            Leading development of 150+ Heat Action Plans integrating GIS-based spatial
+            vulnerability mapping and a differential vulnerability framework using the
+            Pressure and Release (PAR) model.
+          </p>
+          <div class="card-tags">
+            <span>GIS Mapping</span><span>PAR Model</span><span>Heat Vulnerability</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=ujseQlfAuUI" class="pub-link" target="_blank" rel="noopener">View Project →</a>
+        </div>
+
+        <div class="card">
+          <div class="card-tag-top">Maternal Health</div>
+          <h3 class="card-title">Model Postnatal Ward Intervention</h3>
+          <p class="card-org">CII + Andhra Pradesh Govt &nbsp;·&nbsp; 2023–2024</p>
+          <p class="card-desc">
+            Applied Theory of Change models and Logical Frameworks to design and evaluate
+            evidence-based postnatal care infrastructure at Guntur Medical College, with
+            M&amp;E indicators for institutional performance.
+          </p>
+          <div class="card-tags">
+            <span>Theory of Change</span><span>M&amp;E Design</span><span>HMIS Data</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-tag-top">Workplace Health</div>
+          <h3 class="card-title">Workplace Wellness Index</h3>
+          <p class="card-org">CII &nbsp;·&nbsp; 2023–2024</p>
+          <p class="card-desc">
+            Developed and tested a 30-point scoring framework to assess workplace health
+            policies across 50+ companies, measuring employee wellbeing outcomes and informing
+            targeted wellness strategies.
+          </p>
+          <div class="card-tags">
+            <span>Survey Design</span><span>Scoring Framework</span><span>Corporate Health</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-tag-top">Innovation</div>
+          <h3 class="card-title">Centre of Excellence for Health Innovation</h3>
+          <p class="card-org">CII / Gates Foundation &nbsp;·&nbsp; 2023–2024</p>
+          <p class="card-desc">
+            Designed concept notes, theory-driven proposals, and impact evaluation frameworks
+            for a $3M CoE for health innovation submitted to the Bill &amp; Melinda Gates
+            Foundation.
+          </p>
+          <div class="card-tags">
+            <span>Proposal Writing</span><span>Impact Evaluation</span><span>Donor Relations</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-tag-top">Community Health</div>
+          <h3 class="card-title">Mobile Medical Unit Programme</h3>
+          <p class="card-org">Hemkunt Foundation &nbsp;·&nbsp; 2022</p>
+          <p class="card-desc">
+            Coordinated rollout of MMUs serving 20,000+ patients across Uttarakhand, Haryana,
+            Delhi, and Mumbai; analysed medicine stock and contributed to programme reporting.
+          </p>
+          <div class="card-tags">
+            <span>Programme Coordination</span><span>Data Analysis</span><span>Field Work</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-tag-top">WASH &amp; Gender</div>
+          <h3 class="card-title">Dhabba Nahi Campaign</h3>
+          <p class="card-org">Hemkunt Foundation &nbsp;·&nbsp; 2022</p>
+          <p class="card-desc">
+            Led field implementation of a menstrual hygiene campaign engaging 1,000+ women
+            and girls in peri-urban slums across multiple cities.
+          </p>
+          <div class="card-tags">
+            <span>Menstrual Health</span><span>Community Engagement</span><span>SBCC</span>
+          </div>
+        </div>
+
+      </div><!-- /cards-grid -->
+    </div>
+  </section>
+
+  <!-- ========================================================
+       RESEARCH OUTPUTS SECTION
+       ======================================================== -->
+  <section id="research" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">Research Outputs</h2>
+      <p class="section-subtitle fade-in">Publications, reports, and policy briefs.</p>
+
+      <!-- TO EDIT: Update title, year, type, description, and href for each item -->
+      <div class="pub-list fade-in">
+
+        <div class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2025</span>
+            <span class="pub-type">Journal Article</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              Rethinking Heat Risk in India: Why Felt Heat Matters More Than Temperature Alone
+            </h3>
+            <p class="pub-venue">Primera Scientific, 2025</p>
+            <p class="pub-desc">
+              Argues for a shift from ambient temperature metrics to perceived/felt heat indices
+              in assessing climate risk, with implications for India's Heat Action Plans.
+            </p>
+            <!-- Replace # with actual DOI / URL -->
+            <a href="https://primerascientific.com/journals/psmph/PSMPH-07-227" class="pub-link" target="_blank" rel="noopener">Read →</a>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2024</span>
+            <span class="pub-type">Report</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              Climate and Health: Evidence for Current Practices in Resilience &amp; Adaptation
+            </h3>
+            <p class="pub-venue">Confederation of Indian Industry (CII), 2024</p>
+            <p class="pub-desc">
+              Synthesised evidence on climate–health resilience practices to inform CII's
+              advocacy and programming agenda.
+            </p>
+            <a href="https://cii.in/PublicationDetail.aspx?enc=/xjcy/yn+lFLsQS/F5iZRdKuv8pIkxJjsdCTSDg7Dy6d4hlveYkgpytNl6wSmNkYvaeO4e0FujFcwPlOMUeUbI+B8z9le/HWHY/hOWe+CuV/2i2DufhlDjIfEdXlrQqZkiDDwusQAvMT3B7rFM2Kx9TF9yhjzD9W2Smup1ofDOvLO9vDCmjVUOO83HFjDzHA#:~:text=The%20report%20titled%20%22%20Climate%20and%20Health:,of%20the%20largest%20emitters%20of%20greenhouse%20gases" class="pub-link" target="_blank" rel="noopener">Read →</a>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2023</span>
+            <span class="pub-type">Report</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">One Health Paradigm</h3>
+            <p class="pub-venue">CII &amp; Primus Partners, 2023</p>
+            <p class="pub-desc">
+              Co-authored a joint report outlining the One Health framework and its application
+              to health system strengthening in India.
+            </p>
+            <a href="https://www.cii.in/PublicationDetail.aspx?enc=cvfuE9TQAqyQRh5AT/gVuVz2JReQdON2AN/kJJ3TrJU=" class="pub-link" target="_blank" rel="noopener">Read →</a>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2023</span>
+            <span class="pub-type">Policy Commentary</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              PMJAY: Tamil Nadu's Hybrid Health Insurance Model
+            </h3>
+            <p class="pub-venue">Observer Research Foundation (ORF), 2023</p>
+            <p class="pub-desc">
+              Expert commentary analysing Tamil Nadu's unique hybrid model under the
+              Pradhan Mantri Jan Arogya Yojana scheme.
+            </p>
+            <a href="https://www.orfonline.org/expert-speak/pmjay-tamil-nadus-hybrid-model#:~:text=Tamil%20Nadu%20contributes%20a%20premium,under%20the%20PMJAY%2DCMCHIS%20scheme" class="pub-link" target="_blank" rel="noopener">Read →</a>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2022</span>
+            <span class="pub-type">Journal Article</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              Comparison of Psychological Dimensions in Rural Populations with Joint Degenerative Arthritis
+            </h3>
+            <p class="pub-venue">Journal of Musculoskeletal Research, 2022</p>
+            <p class="pub-desc">
+              Investigated the psychological burden of joint degenerative arthritis in rural
+              populations, highlighting disparities in mental health support.
+            </p>
+            <a href="https://www.worldscientific.com/doi/10.1142/S0218957722500014" class="pub-link" target="_blank" rel="noopener">Read →</a>
+          </div>
+        </div>
+
+      </div><!-- /pub-list -->
+    </div>
+  </section>
+
+  <!-- ========================================================
+       AREAS OF INTEREST SECTION
+       ======================================================== -->
+  <section id="interests" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">Areas of Interest</h2>
+      <p class="section-subtitle fade-in">
+        Domains where research, policy, and practice intersect.
+      </p>
+
+      <!-- TO EDIT: Add, remove, or rename interest tags as needed -->
+      <div class="interests-grid fade-in">
+
+        <div class="interest-card">
+          <div class="interest-icon">◈</div>
+          <h3>Climate &amp; Health</h3>
+          <p>Heat vulnerability, climate adaptation, and health equity in urban contexts.</p>
+        </div>
+
+        <div class="interest-card">
+          <div class="interest-icon">◈</div>
+          <h3>Epidemiology &amp; Biostatistics</h3>
+          <p>Disease burden estimation, prevalence studies, and quantitative methods.</p>
+        </div>
+
+        <div class="interest-card">
+          <div class="interest-icon">◈</div>
+          <h3>Maternal &amp; Child Health</h3>
+          <p>Postnatal care, nutrition, and reproductive health outcomes.</p>
+        </div>
+
+        <div class="interest-card">
+          <div class="interest-icon">◈</div>
+          <h3>Health Policy &amp; Systems</h3>
+          <p>Universal health coverage, health financing, and systems strengthening.</p>
+        </div>
+
+        <div class="interest-card">
+          <div class="interest-icon">◈</div>
+          <h3>Disability &amp; Inclusion</h3>
+          <p>Healthcare access and service utilisation among persons with disability.</p>
+        </div>
+
+        <div class="interest-card">
+          <div class="interest-icon">◈</div>
+          <h3>GIS &amp; Spatial Analysis</h3>
+          <p>Spatial vulnerability mapping and geospatial approaches to public health.</p>
+        </div>
+
+        <div class="interest-card">
+          <div class="interest-icon">◈</div>
+          <h3>Monitoring &amp; Evaluation</h3>
+          <p>M&amp;E framework design, indicator development, and impact assessment.</p>
+        </div>
+
+        <div class="interest-card">
+          <div class="interest-icon">◈</div>
+          <h3>One Health</h3>
+          <p>Human–animal–environment interfaces and zoonotic disease surveillance.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       CONFERENCES & CERTIFICATIONS SECTION
+       ======================================================== -->
+  <section id="conferences" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">Conferences &amp; Certifications</h2>
+
+      <div class="two-col-grid fade-in">
+
+        <!-- LEFT: Conferences -->
+        <div>
+          <h3 class="col-heading">Conferences &amp; Presentations</h3>
+
+          <!-- TO EDIT: Update event name, location, and year for each item -->
+          <div class="timeline">
+
+            <div class="timeline-item">
+              <span class="tl-year">2025</span>
+              <div class="tl-content">
+                <p class="tl-title">Poster Presentation — International Conference on Modelling and Informatics for Public Health</p>
+                <p class="tl-org">IIT Bombay, India</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-year">2025</span>
+              <div class="tl-content">
+                <p class="tl-title">State-level SDMA Workshops — Odisha, Gujarat, Tamil Nadu, Andhra Pradesh</p>
+                <p class="tl-org">Recurring, India</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-year">2025</span>
+              <div class="tl-content">
+                <p class="tl-title">National Level Workshops with NDMA — Delhi Heat Action Plan</p>
+                <p class="tl-org">Recurring, India</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-year">2023</span>
+              <div class="tl-content">
+                <p class="tl-title">Paper Presentation — Global Congress on Spinal Disorders</p>
+                <p class="tl-org">Dubai, UAE</p>
+              </div>
+            </div>
+
+          </div><!-- /timeline -->
+        </div>
+
+        <!-- RIGHT: Certifications -->
+        <div>
+          <h3 class="col-heading">Certifications &amp; Training</h3>
+
+          <div class="timeline">
+
+            <div class="timeline-item">
+              <span class="tl-year">2025 (Ongoing)</span>
+              <div class="tl-content">
+                <p class="tl-title">Developing the SIR Model in R</p>
+                <p class="tl-org">Imperial College London</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-year">2025</span>
+              <div class="tl-content">
+                <p class="tl-title">Research Facilitation Workshop — Multiple Long-Term Conditions</p>
+                <p class="tl-org">NIHR Global Health Research Centre</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-year">2022</span>
+              <div class="tl-content">
+                <p class="tl-title">Systematic Reviews and Meta-Analysis</p>
+                <p class="tl-org">Johns Hopkins University</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-year">2022</span>
+              <div class="tl-content">
+                <p class="tl-title">Cancer Research Data Science Master Class</p>
+                <p class="tl-org">Public Health Foundation of India (PHFI)</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="tl-year">2022</span>
+              <div class="tl-content">
+                <p class="tl-title">WASH Assessment and Evaluation Workshop</p>
+                <p class="tl-org">ICMR-NIREH</p>
+              </div>
+            </div>
+
+          </div><!-- /timeline -->
+        </div>
+
+      </div><!-- /two-col-grid -->
+    </div>
+  </section>
+
+  <!-- ========================================================
+       CONTACT SECTION
+       ======================================================== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">Contact</h2>
+      <p class="section-subtitle fade-in">
+        Open to research collaborations, speaking engagements, and policy consultations.
+      </p>
+
+      <div class="contact-info fade-in">
+        <div class="contact-item">
+          <span class="contact-icon">✉</span>
+          <a href="mailto:prernaojha15@gmail.com">prernaojha15@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">in</span>
+          <a href="https://www.linkedin.com/in/prerna-ojha-30156a163/" target="_blank" rel="noopener">
+            linkedin.com/in/prerna-ojha-30156a163
+          </a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <span>Noida, Uttar Pradesh, India</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       FOOTER
+       ======================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Prerna Ojha</p>
+      <p class="footer-copy">© 2025 · Built with care</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
